@@ -1,0 +1,4 @@
+interface:
+  display_name: "Governed UI Design"
+  short_description: "Compile UI doctrine into strict screen prompts"
+  default_prompt: "Use $governed-ui-design to turn a broad design playbook into a strict screen-specific prompt or critique with topology, role mapping, forbidden patterns, and a critique gate."
